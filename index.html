@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+<nav>
+    <div class="logo">portfolio</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <img
+      src="https://api.dicebear.com/7.x/personas/svg?seed=Alex&backgroundColor=b6e3f4"
+      alt="Profile Photo"
+    />
+    <h1>Hi, I'm utsav </h1>
+    <p>I'm a beginner web developer learning HTML, CSS, and JavaScript. I like building small projects and figuring things out on my own.</p>
+    <a href="#contact" class="btn outline">Get in Touch</a>
+  </div>
+
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p class="about-text">
+      I started learning web development about 6 months ago. I mostly follow tutorials on YouTube and try to build stuff on my own after. I'm still learning a lot and my code isn't perfect but I enjoy it a lot. 
+      <br><br>
+      When I'm not coding, I like to play games and watch tech videos. My goal is to get a job as a junior developer someday.
+    </p>
+  </section>
+
+  <hr>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span class="skill-tag">HTML</span>
+      <span class="skill-tag">CSS</span>
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">GitHub</span>
+      <span class="skill-tag">VS Code</span>
+
+    </div>
+  </section>
+
+  <hr>
+
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-form">
+      <input type="text" id="name" placeholder="Your name" />
+      <input type="email" id="email" placeholder="Your email" />
+      <textarea id="message" placeholder="Your message..."></textarea>
+      <button onclick="sendMessage()">Send Message</button>
+      <p id="form-msg">Thanks! I'll get back to you soon </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Made by Utsav Munda &nbsp;|&nbsp; 2026</p>
+  </footer>
+
+
+
+</body>
+</html>
